@@ -19,7 +19,7 @@ bladeInk = "1.3.3"
 
 # Test
 junit = "6.1.3"
-mockito = "5.24.0"
+mockito = "5.25.0"
 
 # LWJGL constraint floor (avoid issues on Java 25+)
 lwjgl3 = "3.4.3"
@@ -32,11 +32,11 @@ androidTargetSdk = "35"
 androidMinSdk = "21"
 
 # Gradle plugins
-construo = "2.3.0"
+construo = "2.4.0"
 # foojay-resolver-convention is applied in settings.gradle.kts where the type-safe `libs` accessor
 # is not available. The version literal in settings.gradle.kts MUST be kept in sync with this entry.
 foojayResolver = "1.0.0"
-graalNative = "1.1.19"
+graalNative = "1.1.20"
 spotless = "8.12.0"
 errorprone = "5.2.0"
 errorproneCore = "2.53.0"
